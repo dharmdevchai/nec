@@ -26,6 +26,6 @@ A Java Swing-based desktop application designed to simulate telephone system cal
     ├── LinesTablePanel.java
     ├── MainFrame.java
     └── StatusPanel.java
-![State 1](https://raw.githubusercontent.com/dharmdevchai/nec_lab_assignments/main/6thSem/simulation_and_modeling/src/main/java/com/dharmdev/telephone_simulation/delay_call/output/1.png)
 
-![State 2](https://raw.githubusercontent.com/dharmdevchai/nec_lab_assignments/main/6thSem/simulation_and_modeling/src/main/java/com/dharmdev/telephone_simulation/delay_call/output/2.png)
+![State 1](output/1.png)
+![State 2](output/2.png)
