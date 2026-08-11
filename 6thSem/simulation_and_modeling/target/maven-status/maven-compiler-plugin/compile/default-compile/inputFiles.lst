@@ -1,4 +1,3 @@
-/home/dharmdev/NetBeansProjects/simulation_and_modeling/src/main/java/LineTablePanel.java
 /home/dharmdev/NetBeansProjects/simulation_and_modeling/src/main/java/com/dharmdev/dice_roll_simulation/dice_roll_simulation_jframe.java
 /home/dharmdev/NetBeansProjects/simulation_and_modeling/src/main/java/com/dharmdev/ks_test/KS_Test.java
 /home/dharmdev/NetBeansProjects/simulation_and_modeling/src/main/java/com/dharmdev/pi_value_estimation/pi_value_jframe.java
@@ -31,3 +30,5 @@
 /home/dharmdev/NetBeansProjects/simulation_and_modeling/src/main/java/com/dharmdev/telephone_simulation/lost_call/ui/SystemStatusPanel.java
 /home/dharmdev/NetBeansProjects/simulation_and_modeling/src/main/java/com/kush/pure_pursuit_simulation/GamePanel.java
 /home/dharmdev/NetBeansProjects/simulation_and_modeling/src/main/java/com/kush/pure_pursuit_simulation/Welcome.java
+/home/dharmdev/NetBeansProjects/simulation_and_modeling/src/main/java/com/kush/telephone_simulation/delay_call/Main.java
+/home/dharmdev/NetBeansProjects/simulation_and_modeling/src/main/java/com/kush/telephone_simulation/lost_call/Main.java
